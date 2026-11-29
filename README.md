@@ -37,3 +37,17 @@ An end-to-end data engineering and business intelligence project using Walmart s
 - Pandas
 - Matplotlib
 - GitHub
+- ## Project Workflow
+
+1. **Data Storage:** Walmart datasets stored in AWS S3.
+2. **Data Warehouse:** Raw datasets loaded into Snowflake.
+3. **Data Transformation:** dbt staging models prepare and clean data.
+4. **Data Modeling:** SCD Type 1 dimensions and SCD Type 2 historical tracking.
+5. **Analytics:** SQL models support business reporting and analysis.
+6. **Visualization:** Python generates 12 analytical reports.
+
+## Project Review
+
+This repository includes project documentation, dbt models, Python reporting scripts, and report visualizations.
+
+The project demonstrates an end-to-end data engineering and business intelligence workflow, from raw data ingestion to analytical reporting.
